@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.0"
+  version: "0.9.0"
 
 package:
   name: xpustat
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/x/xpustat/xpustat-${{ version }}.tar.gz
-  sha256: 3306f0e3e6cc8bdd76cd7d183aff370e05baba128b7fdf0758e8efed9846a191
+  sha256: 77a5944fa04aecbe26ea13c47ea239b34f41a2f4ff801f808c3f8af4714a5324
 
 build:
   noarch: python
